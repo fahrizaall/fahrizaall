@@ -28,19 +28,19 @@ I build across **web**, **backend services**, and **mobile apps** with a strong 
 ![Next.js](https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white&style=flat-square)
 ![Node.js](https://img.shields.io/badge/Node.js-43853D?logo=node.js&logoColor=white&style=flat-square)
 ![Express](https://img.shields.io/badge/Express-000000?logo=express&logoColor=white&style=flat-square)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?logo=flutter&logoColor=white&style=flat-square)
 ![Fastify](https://img.shields.io/badge/Fastify-000000?logo=fastify&logoColor=white&style=flat-square)
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?logo=laravel&logoColor=white&style=flat-square)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?logo=flutter&logoColor=white&style=flat-square)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?logo=postgresql&logoColor=white&style=flat-square)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white&style=flat-square)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?logo=mongodb&logoColor=white&style=flat-square)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white&style=flat-square)
 ![Redis](https://img.shields.io/badge/Redis-DC382D?logo=redis&logoColor=white&style=flat-square)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white&style=flat-square)
 ![Nginx](https://img.shields.io/badge/Nginx-009639?logo=nginx&logoColor=white&style=flat-square)
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?logo=githubactions&logoColor=white&style=flat-square)
 
 <details>
-<summary><strong>📦 Show All Tech I Use</strong></summary>
+<summary><strong>📦 All Tech I Use</strong></summary>
 
 #### 🔹 **Frontend**
 <div style="display: flex; gap: 6px; flex-wrap: wrap;">
@@ -57,8 +57,8 @@ I build across **web**, **backend services**, and **mobile apps** with a strong 
 <div style="display: flex; gap: 6px; flex-wrap: wrap;">
   <img src="https://img.shields.io/badge/Node.js-339933?logo=node.js&logoColor=white&style=flat-square" />
   <img src="https://img.shields.io/badge/Express-000000?logo=express&logoColor=white&style=flat-square" />
-  <img src="https://img.shields.io/badge/Fastify-000000?logo=fastify&logoColor=white&style=flat-square" />
   <img src="https://img.shields.io/badge/NestJS-E0234E?logo=nestjs&logoColor=white&style=flat-square" />
+  <img src="https://img.shields.io/badge/Fastify-000000?logo=fastify&logoColor=white&style=flat-square" />
   <img src="https://img.shields.io/badge/Laravel-FF2D20?logo=laravel&logoColor=white&style=flat-square" />
   <img src="https://img.shields.io/badge/PHP-777BB4?logo=php&logoColor=white&style=flat-square" />
 </div>
@@ -102,13 +102,6 @@ I build across **web**, **backend services**, and **mobile apps** with a strong 
 <div style="display: flex; gap: 6px; flex-wrap: wrap;">
   <img src="https://img.shields.io/badge/RabbitMQ-FF6600?logo=rabbitmq&logoColor=white&style=flat-square" />
   <img src="https://img.shields.io/badge/Kafka-231F20?logo=apachekafka&logoColor=white&style=flat-square" />
-</div>
-
-#### 🔹 **AI Integration (Not model building)**
-<div style="display: flex; gap: 6px; flex-wrap: wrap;">
-  <img src="https://img.shields.io/badge/OpenAI%20API-412991?logo=openai&logoColor=white&style=flat-square" />
-  <img src="https://img.shields.io/badge/Claude%20API-000000?logo=anthropic&logoColor=white&style=flat-square" />
-  <img src="https://img.shields.io/badge/Gemini%20API-4285F4?logo=google&logoColor=white&style=flat-square" />
 </div>
 
 #### 🔹 **Tools**
